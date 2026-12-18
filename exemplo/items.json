@@ -1,0 +1,39 @@
+{
+ "items": [
+  {
+   "name": "Bricklaying arm, block A",
+   "area_m2": 850,
+   "robot_rate_m2_day": 220,
+   "hazard_pct": 45,
+   "supervision_pct": 90
+  },
+  {
+   "name": "Rebar tying crawler",
+   "area_m2": 640,
+   "robot_rate_m2_day": 180,
+   "hazard_pct": 55,
+   "supervision_pct": 85
+  },
+  {
+   "name": "Site scanning drone",
+   "area_m2": 1900,
+   "robot_rate_m2_day": 300,
+   "hazard_pct": 20,
+   "supervision_pct": 95
+  },
+  {
+   "name": "Material hauling AGV",
+   "area_m2": 1200,
+   "robot_rate_m2_day": 260,
+   "hazard_pct": 38,
+   "supervision_pct": 88
+  },
+  {
+   "name": "Facade inspection climber",
+   "area_m2": 420,
+   "robot_rate_m2_day": 90,
+   "hazard_pct": 72,
+   "supervision_pct": 100
+  }
+ ]
+}
